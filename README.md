@@ -1,77 +1,71 @@
-### 👋 Hey, I’m Sabarish (@Mr-Saab-29)
+# 👋 Hey, I'm Sabarish (@Mr-Saab-29)
 
-I build machine learning systems end-to-end — from problem formulation and experimentation to deployment, monitoring, and evaluation.
+I work on machine learning, with a particular interest in forecasting, scientific applications and building ML systems that can be used in practice.
 
-My background combines 4 years of industrial engineering with a Master’s in Data Sciences & Business Analytics at CentraleSupélec & ESSEC. That journey shaped how I approach ML: understand the system first, establish strong baselines, experiment rigorously, and add complexity only when the evidence supports it.
+Before pursuing my Master's in Data Sciences & Business Analytics at CentraleSupélec & ESSEC, I spent four years working in automotive engineering. That experience still influences how I approach machine learning. I like to understand the system I'm working with, its constraints and the assumptions behind a problem before deciding how to model it.
 
-My recent work spans time-series forecasting, energy systems, deep learning, recommendation systems, LLM applications, and production ML.
+I'm interested in both the research and engineering aspects of machine learning.
 
----
+### 🔬 Research & Technical Interests
 
-### 🔬 What I’m interested in
-* Machine Learning & Deep Learning — robust modelling, evaluation, and experimentation
-* Time Series & Forecasting — temporal validation, non-stationarity, energy and operational systems
-* Scientific ML & Energy Systems — data-driven modelling of physical and industrial systems
-* LLM & Agentic Systems — RAG, agents, orchestration, evaluation, and tool use
-* Production ML — reproducible pipelines, monitoring, experiment tracking, and deployment
+- **Scientific Machine Learning:** Data-driven modelling of physical and biological systems, surrogate modelling and scientific applications of deep learning.
+- **Time Series & Forecasting:** Temporal dependencies, non-stationarity, probabilistic forecasting and energy systems.
+- **Deep Learning:** Representation learning, transfer learning, generalization and uncertainty quantification.
+- **LLM & Agentic Systems:** Retrieval, tool use, agent orchestration and evaluation.
+- **Production ML:** Reproducible experiments, model deployment, monitoring and pipeline development.
 
----
+### 🧠 How I Approach Machine Learning
 
-### 🧠 How I approach ML
-I care about more than getting a good metric on a test set.
-* Start with simple, meaningful baselines
-* Use leakage-safe and out-of-time validation
-* Design controlled experiments and ablation studies
-* Treat negative results as useful experimental evidence
-* Evaluate models against the decision they support, not only a loss function
-* Prioritize robustness, reproducibility, and monitoring
-* Add model complexity when experiments justify it
+I usually start with a simple baseline. Before moving to a more complex model, I want to understand where the baseline fails and whether the additional complexity addresses those failures.
 
----
+Some principles I try to follow in my work:
 
-### 🤖 Applied AI & ML Systems
-I also build systems across:
+- Understand the data-generating process and the assumptions behind the problem.
+- Use validation strategies that reflect the conditions under which the model will be used.
+- Design controlled experiments and ablation studies.
+- Document negative results and investigate why an experiment failed.
+- Examine model behaviour under distribution shifts.
+- Consider the downstream decisions when choosing evaluation metrics.
+- Keep experiments reproducible and implementations maintainable.
 
-* LLM / Agentic AI — RAG, multi-agent workflows, MCP and structured evaluation
-* Recommendation & Ranking — retrieval, learning-to-rank and recommender architectures
-* Computer Vision — image translation, detection and segmentation
-* ML Engineering — APIs, Docker, CI/CD, orchestration, monitoring and experiment tracking
+I'm particularly interested in understanding whether improvements in model performance hold beyond the conditions under which they were initially observed.
 
-### 🚀 Currently exploring
-I’m particularly interested in problems where machine learning interacts with complex real-world systems — from industrial forecasting and energy systems to scientific ML and modern AI applications.
+### 🚀 Selected Projects
 
-Current areas I’m exploring include:
+| Project | Focus |
+|---|---|
+| Electricity Demand Forecasting | National and regional electricity demand modelling in France |
+| FairAffinity | Two-tower retrieval, learning-to-rank and fairness-aware recommendation |
+| MedDec | Clinical text classification and comparison of transformer architectures |
+| MRI Denoising | Medical image restoration using convolutional autoencoders |
+| Agentic AI Systems | LLM workflows, tool integration and orchestration |
 
-* Scientific Machine Learning and ML for physical systems
-* Probabilistic and uncertainty-aware modelling
-* Reliable time-series forecasting
-* LLM agents and tool-using systems
-* Evaluation and monitoring of production ML systems
+### 🧪 Currently Working On
 
----
+I'm currently conducting an independent investigation into transfer learning for neuroimaging. I'm interested in how learned representations generalize across tasks and whether incorporating anatomical information can improve model performance.
 
-### 🛠️ Stack
-*Languages:* Python · SQL · C++ · R
+I'm also spending time studying probabilistic modelling, uncertainty quantification and cloud infrastructure for machine learning.
 
-*Machine Learning:* PyTorch · TensorFlow · Scikit-learn · LightGBM · XGBoost
+### 🛠️ Technical Toolkit
 
-*LLM / AI Engineering* LangChain · LangGraph · RAG · MCP · Vector Search
+**Programming:** Python · SQL · C++ · R
 
-*ML Engineering & Data* MLflow · Airflow · Docker · FastAPI · Git · CI/CD · Grafana · InfluxDB
+**Machine Learning:** PyTorch · TensorFlow · Scikit-learn · LightGBM · XGBoost
 
-*Cloud* AWS · Google Cloud Platform
+**Scientific Computing:** NumPy · SciPy · Pandas
 
----
+**LLM Applications:** LangChain · LangGraph · RAG · MCP · FAISS
 
-### 🤝 Reach out
-📬 sabariravi29597@gmail.com  
-🔗 https://www.linkedin.com/in/sabarishravim/
+**ML Engineering:** MLflow · Dagster · Airflow · Docker · FastAPI · Git · CI/CD · Grafana · InfluxDB
 
----
+**Currently developing:** AWS · Google Cloud Platform
 
-> From building car components to building ML systems — still solving systems, just at a different scale.
+### 🤝 Reach Out
 
-<!---
-Mr-Saab-29/Mr-Saab-29 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm happy to discuss machine learning, research ideas, technical projects and potential collaborations.
+
+📬 [Email](mailto:sabariravi29597@gmail.com)
+
+🔗 [LinkedIn](https://www.linkedin.com/in/sabarishravim/)
+
+> From building car components to building ML systems, still solving systems, just at a different scale.
